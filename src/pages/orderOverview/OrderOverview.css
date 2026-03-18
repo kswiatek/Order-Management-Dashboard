@@ -1,0 +1,29 @@
+.overview-container {
+  margin: 0 1rem;
+}
+
+.table {
+  width: 100%;
+}
+
+.buttons-container {
+  display: flex;
+  justify-content: end;
+  margin-top: 0.5rem;
+  gap: 1rem;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 8rem;
+  height: 2rem;
+  background: rgb(63, 38, 156);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.buttons-cell button {
+  width: 50px;
+}

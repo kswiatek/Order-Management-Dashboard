@@ -1,0 +1,39 @@
+{
+  "name": "react-codesandbox",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "react": "18",
+    "react-dom": "18",
+    "react-scripts": "5.0.1",
+    "typescript": "5.9.3",
+    "uuid": "13.0.0",
+    "react-router-dom": "7.13.1",
+    "@types/react-router-dom": "5.3.3"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "format": "prettier --write \"**/*.+(js|json|css|md|mdx|html)\""
+  },
+  "eslintConfig": {
+    "extends": "react-app"
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "lint-staged && npm run build"
+    }
+  },
+  "browserslist": [
+    ">0.2%",
+    "not dead",
+    "not ie <= 11",
+    "not op_mini all"
+  ],
+  "devDependencies": {
+    "prettier": "^1.19.1",
+    "husky": "^4.2.3",
+    "lint-staged": "^10.0.8"
+  }
+}
